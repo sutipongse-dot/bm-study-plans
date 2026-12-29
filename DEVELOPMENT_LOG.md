@@ -23,3 +23,13 @@
 - ใช้ Source ที่ตรวจรับโดยไม่เปลี่ยน UI หรือข้อมูล เพิ่ม .nojekyll, VERSION และคู่มือเผยแพร่/อัปเดต.
 - PASS: syntax, simulated DOM 15 cards + 45 grade views + zoom + PDF references; ตรวจ PDF 15 ชุด (3 หน้าต่อไฟล์) และตรวจ pattern email/เลขยาว/คำนำหน้าชื่อในเนื้อหาที่เผยแพร่ ไม่พบรายการตรง pattern. ไม่ใช่การรับรอง PII แบบสมบูรณ์.
 - PENDING: สร้าง Repository, เปิด GitHub Pages, ตรวจ URL ออนไลน์และเบราว์เซอร์จริง. ห้ามบันทึกว่าผ่านก่อนตรวจหลักฐาน.
+
+### ผลเผยแพร่และตรวจรับออนไลน์ — 29 ธันวาคม 2569
+- Repository แยก: https://github.com/sutipongse-dot/bm-study-plans (public ตามอนุมัติ)
+- Release commit: 7af8a23feaabaf02dfa1f5d6075687d1cd3afcf3; ตรวจ Git blob SHA ตรงชุด Release ทั้ง 44 ไฟล์
+- GitHub Pages: main / (root), HTTPS; workflow 52462366978 completed/success; GitHub Settings ยืนยัน site live
+- URL: https://sutipongse-dot.github.io/bm-study-plans/
+- PASS (Chrome desktop ออนไลน์): หน้าแรกและภาพปก 2 รูป 1448×2048; แกลเลอรี ม.ต้น 6 แผน / ม.ปลาย 9 แผน; หมุนย้อนจากแผนแรกไปแผนสุดท้ายและกลับ; เปิดรายละเอียด ม.ต้นและแผน AI; สลับชั้นปี ม.3/ม.6; ซูม 150% และปิดคืนตำแหน่งเดิม; ภาพการ์ดกลาง HD โหลดสำเร็จ; เปิด PDF แผน AI จริงครบ 3 หน้า.
+- ข้อสังเกต: ภาพการ์ดกลางอาจว่างชั่วครู่ระหว่างโหลด HD แล้วแสดงผลครบ; ตัวอักษรเล็กควรใช้ภาพขยาย. ยังไม่ได้ตรวจ touch/ขนาดหน้าจอมือถือจริงหรือดาวน์โหลด PDF ทุกไฟล์ผ่านเบราว์เซอร์ (ทดสอบความครบถ้วนของไฟล์และ simulated DOM แล้ว).
+- Rollback: ใช้ release ZIP ที่สำรองไว้ หรือย้อนกลับ commit ของการเปลี่ยนแปลงในอนาคตเป็น release commit ข้างต้น; ระงับ Pages ได้หากจำเป็น.
+- Handoff: ยังไม่เปลี่ยน BM Academic Portal, BM Curriculum หรือระบบอื่น; ตรวจรับเว็บไซต์ออนไลน์ก่อนเพิ่มลิงก์ Portal. ปรับปรุงภาพ/แผน/ข้อมูลตาม README ในเวอร์ชันถัดไป.
